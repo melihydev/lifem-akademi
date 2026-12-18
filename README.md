@@ -18,12 +18,15 @@ YKS'ye hazırlanan öğrenciler ve koçları için çalışma takip platformu. K
 - Net hedeflerini ve haftalık görüşme günlerini takip eder.
 - Haftanın programını sonraki haftaya ya da başka bir öğrenciye kopyalar.
 - Görev verilen son 3 günde hiçbir şey yapmayan öğrenci için "Takip et" uyarısı alır.
+- Öğrencisinin tahmini YKS puanını ve sıralamasını görür.
+- Koçluğu bitirebilir. Öğrencinin hesabı ve geçmişi kalır.
 
 **Öğrenci**
 - O günün görevlerini görür, tamamladığını işaretler.
 - Doğru, yanlış ve boş sayılarını girer.
+- Son 14 günde kaçırdığı görevleri "Yapılmayanlar" bölümünden tamamlar.
 - TYT, AYT ve branş denemelerini kaydeder, net gelişimini grafikte izler.
-- Netlerinden son 3 yıla göre tahmini YKS puanını ve sıralamasını görür. Koç bu aracı öğrenci bazında kapatabilir.
+- Netlerinden son 3 yıla göre tahmini YKS puanını ve sıralamasını görür. Son denemeyi ya da son 3 denemenin ortalamasını seçebilir. Koç bu aracı öğrenci bazında kapatabilir.
 - Günlük programını defter sayfası görünümünde resim olarak indirir.
 
 **Yönetici**
@@ -49,7 +52,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 - **Veritabanı:** MySQL / MariaDB
 - **Arayüz:** HTML, CSS ve sade JavaScript. Telefona uyumlu, koyu modu var, dışarıdan kütüphane yüklemez.
 - **Yayın:** Paylaşımlı hosting, derleme adımı yok
-- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 490'dan fazla otomatik kontrol
+- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 560'tan fazla otomatik kontrol
 
 ## Öne çıkan kararlar
 
@@ -63,6 +66,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 | Gereksiz kişisel veri toplanmamalı | Telefon ve doğum tarihi istenmiyor | İhtiyaç duyulmayan veri tutulmuyor |
 | Değişiklikler karşı tarafta hemen görünmeli | Açık sayfa 5 saniyede bir değişiklik soruyor | Paylaşımlı hosting sürekli açık bağlantıya uygun değil |
 | ÖSYM puan formülünü tam yayımlamıyor | Katsayılar ÖSYM'nin yayımladığı tablolardan üretiliyor, sonuç "Tahmini" yazıyor | Kesin olmayan sonuç kesinmiş gibi gösterilmiyor |
+| Oturum kapanınca formda yazılanlar kayboluyordu | Yazılanlar o sekmede saklanıyor, girişten sonra geri geliyor | Kullanıcı kontrol edip kendisi kaydediyor, şifre alanları hiç saklanmıyor |
 
 ## Nasıl geliştirildi?
 
@@ -72,6 +76,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 | Sürüm | Yayın tarihi | Neler geldi? |
 |---|---|---|
+| 4 | 18 Aralık 2026 | Yapılmayanlar listesi, koçluğu bitirme, koç için puan ve sıralama, son 3 deneme ortalaması, oturum kapanınca yazılanların korunması |
 | 3 | 18 Aralık 2026 | Anlık güncelleme, program kopyalama ve toplu düzenleme, "Takip et" uyarısı, öğrenci aktarma, şifre değiştirme, tahmini YKS puanı ve sıralaması |
 | 2 | 18 Aralık 2026 | Yeni arayüz, günlük program ve görevler, denemeler, net grafikleri, hedefler, görüşme takvimi, koyu mod |
 | 1 | 18 Aralık 2026 | Üyelik, referans koduyla kayıt, koç onayı, yönetici paneli |
