@@ -15,7 +15,7 @@ YKS'ye hazırlanan öğrenciler ve koçları için çalışma takip platformu. K
 - Kendi referans koduyla gelen öğrencileri onaylar ya da reddeder.
 - Güne ya da bütün haftaya konu, soru ve deneme görevi ekler.
 - Kimin neyi tamamladığını ve neyin eksik kaldığını tek ekranda görür.
-- Net hedeflerini ve haftalık görüşme günlerini takip eder.
+- Net hedeflerini ve haftalık görüşme günlerini takip eder. Öğrencinin haftası görüşme gününden başlar, isterse pazartesiye çevirir.
 - Haftanın programını sonraki haftaya ya da başka bir öğrenciye kopyalar.
 - Görev verilen son 3 günde hiçbir şey yapmayan öğrenci için "Takip et" uyarısı alır.
 - Ana sayfada her öğrencinin haftalık ilerlemesini görür, geride kalan üstte çıkar.
@@ -63,7 +63,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 - **Arayüz:** HTML, CSS ve sade JavaScript. Telefona uyumlu, koyu modu var, dışarıdan kütüphane yüklemez.
 - **Video bilgileri:** YouTube Data API v3. Anahtar yalnız sunucuda durur, videolar sitede barındırılmaz.
 - **Yayın:** Paylaşımlı hosting, derleme adımı yok
-- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 860'tan fazla otomatik kontrol
+- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 900'den fazla otomatik kontrol
 
 ## Öne çıkan kararlar
 
@@ -87,6 +87,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 | Sürüm | Yayın tarihi | Neler geldi? |
 |---|---|---|
+| 9 | 21 Aralık 2026 | Haftanın öğrencinin görüşme gününden başlaması, şeritte görüşme günü işareti, kısalan "Yeni notlar" kutusu |
 | 8 | 20 Aralık 2026 | Listelerde YouTube Short'larını gizleme |
 | 7 | 20 Aralık 2026 | YouTube oynatma listesinden programa video ekleme, her sekmede bir kez çıkan aydınlatma bildirimi, yenilenen aydınlatma metni |
 | 6 | 20 Aralık 2026 | Haftalık durum, "Yeni notlar" bölümü, kod ve kayıt bağlantısı kopyalama, şifreyi göster/gizle, yenilenen aydınlatma metni, Türkçe 404 sayfası |
