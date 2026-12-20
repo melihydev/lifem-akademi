@@ -18,20 +18,28 @@ YKS'ye hazırlanan öğrenciler ve koçları için çalışma takip platformu. K
 - Net hedeflerini ve haftalık görüşme günlerini takip eder.
 - Haftanın programını sonraki haftaya ya da başka bir öğrenciye kopyalar.
 - Görev verilen son 3 günde hiçbir şey yapmayan öğrenci için "Takip et" uyarısı alır.
+- Ana sayfada her öğrencinin haftalık ilerlemesini görür, geride kalan üstte çıkar.
+- Göreve açıklama ve bağlantı ekler. Öğrencilerin "yapamadım" notlarını ana sayfada toplu görür.
+- Gününden sonra yapılan görevi "geç tamamlandı" etiketiyle ayırt eder.
 - Öğrencisinin tahmini YKS puanını ve sıralamasını görür.
+- Referans kodunu ya da kodu hazır dolduran kayıt bağlantısını tek dokunuşla kopyalar.
 - Koçluğu bitirebilir. Öğrencinin hesabı ve geçmişi kalır.
 
 **Öğrenci**
 - O günün görevlerini görür, tamamladığını işaretler.
 - Doğru, yanlış ve boş sayılarını girer.
 - Son 14 günde kaçırdığı görevleri "Yapılmayanlar" bölümünden tamamlar.
+- Yapamadığı görev için koçuna not bırakır.
 - TYT, AYT ve branş denemelerini kaydeder, net gelişimini grafikte izler.
 - Netlerinden son 3 yıla göre tahmini YKS puanını ve sıralamasını görür. Son denemeyi ya da son 3 denemenin ortalamasını seçebilir. Koç bu aracı öğrenci bazında kapatabilir.
 - Günlük programını defter sayfası görünümünde resim olarak indirir.
+- Onay bekleyen başvurusunu geri çekebilir. Koçluğu bitse de geçmişini görmeye devam eder.
 
 **Yönetici**
 - Koç hesabı açar, üyeleri yönetir.
 - Öğrenciyi geçmişiyle birlikte başka koça aktarır.
+- Koçu olmayan öğrenciyi bir koça bağlar.
+- Her koçun onaylı ve bekleyen öğrencilerini ayrı görür.
 - Şifresini unutanlar için süreli bağlantı üretir. Kimsenin şifresini göremez.
 
 ## Ekranlar
@@ -52,7 +60,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 - **Veritabanı:** MySQL / MariaDB
 - **Arayüz:** HTML, CSS ve sade JavaScript. Telefona uyumlu, koyu modu var, dışarıdan kütüphane yüklemez.
 - **Yayın:** Paylaşımlı hosting, derleme adımı yok
-- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 560'tan fazla otomatik kontrol
+- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 730'dan fazla otomatik kontrol
 
 ## Öne çıkan kararlar
 
@@ -76,6 +84,8 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 | Sürüm | Yayın tarihi | Neler geldi? |
 |---|---|---|
+| 6 | 20 Aralık 2026 | Haftalık durum, "Yeni notlar" bölümü, kod ve kayıt bağlantısı kopyalama, şifreyi göster/gizle, yenilenen aydınlatma metni, Türkçe 404 sayfası |
+| 5 | 19 Aralık 2026 | Görev açıklaması ve "yapamadım" notu, "geç tamamlandı" etiketi, koçluk bitince geçmişi görme, başvuruyu geri çekme, öğrenciyi koça bağlama |
 | 4 | 18 Aralık 2026 | Yapılmayanlar listesi, koçluğu bitirme, koç için puan ve sıralama, son 3 deneme ortalaması, oturum kapanınca yazılanların korunması |
 | 3 | 18 Aralık 2026 | Anlık güncelleme, program kopyalama ve toplu düzenleme, "Takip et" uyarısı, öğrenci aktarma, şifre değiştirme, tahmini YKS puanı ve sıralaması |
 | 2 | 18 Aralık 2026 | Yeni arayüz, günlük program ve görevler, denemeler, net grafikleri, hedefler, görüşme takvimi, koyu mod |
