@@ -19,6 +19,7 @@ YKS'ye hazırlanan öğrenciler ve koçları için çalışma takip platformu. K
 - Haftanın programını sonraki haftaya ya da başka bir öğrenciye kopyalar.
 - Görev verilen son 3 günde hiçbir şey yapmayan öğrenci için "Takip et" uyarısı alır.
 - Ana sayfada her öğrencinin haftalık ilerlemesini görür, geride kalan üstte çıkar.
+- YouTube oynatma listesinin bağlantısını ekler, videolar adı, kapak resmi ve süresiyle kendiliğinden gelir. Sıradaki videoyu tek dokunuşla öğrencinin gününe koyar.
 - Göreve açıklama ve bağlantı ekler. Öğrencilerin "yapamadım" notlarını ana sayfada toplu görür.
 - Gününden sonra yapılan görevi "geç tamamlandı" etiketiyle ayırt eder.
 - Öğrencisinin tahmini YKS puanını ve sıralamasını görür.
@@ -30,6 +31,7 @@ YKS'ye hazırlanan öğrenciler ve koçları için çalışma takip platformu. K
 - Doğru, yanlış ve boş sayılarını girer.
 - Son 14 günde kaçırdığı görevleri "Yapılmayanlar" bölümünden tamamlar.
 - Yapamadığı görev için koçuna not bırakır.
+- Video görevinde kapak resmini, hocayı ve süreyi görür, dokununca YouTube'da izler.
 - TYT, AYT ve branş denemelerini kaydeder, net gelişimini grafikte izler.
 - Netlerinden son 3 yıla göre tahmini YKS puanını ve sıralamasını görür. Son denemeyi ya da son 3 denemenin ortalamasını seçebilir. Koç bu aracı öğrenci bazında kapatabilir.
 - Günlük programını defter sayfası görünümünde resim olarak indirir.
@@ -59,6 +61,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 - **Arka plan:** PHP 8, framework yok
 - **Veritabanı:** MySQL / MariaDB
 - **Arayüz:** HTML, CSS ve sade JavaScript. Telefona uyumlu, koyu modu var, dışarıdan kütüphane yüklemez.
+- **Video bilgileri:** YouTube Data API v3. Anahtar yalnız sunucuda durur, videolar sitede barındırılmaz.
 - **Yayın:** Paylaşımlı hosting, derleme adımı yok
 - **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 820'den fazla otomatik kontrol
 
@@ -84,7 +87,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 | Sürüm | Yayın tarihi | Neler geldi? |
 |---|---|---|
-| 7 | 20 Aralık 2026 | YouTube oynatma listesinden programa video ekleme (kod yayında, yakında açılacak), her sekmede bir kez çıkan aydınlatma bildirimi, yenilenen aydınlatma metni |
+| 7 | 20 Aralık 2026 | YouTube oynatma listesinden programa video ekleme, her sekmede bir kez çıkan aydınlatma bildirimi, yenilenen aydınlatma metni |
 | 6 | 20 Aralık 2026 | Haftalık durum, "Yeni notlar" bölümü, kod ve kayıt bağlantısı kopyalama, şifreyi göster/gizle, yenilenen aydınlatma metni, Türkçe 404 sayfası |
 | 5 | 19 Aralık 2026 | Görev açıklaması ve "yapamadım" notu, "geç tamamlandı" etiketi, koçluk bitince geçmişi görme, başvuruyu geri çekme, öğrenciyi koça bağlama |
 | 4 | 18 Aralık 2026 | Yapılmayanlar listesi, koçluğu bitirme, koç için puan ve sıralama, son 3 deneme ortalaması, oturum kapanınca yazılanların korunması |
