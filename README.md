@@ -60,7 +60,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 - **Veritabanı:** MySQL / MariaDB
 - **Arayüz:** HTML, CSS ve sade JavaScript. Telefona uyumlu, koyu modu var, dışarıdan kütüphane yüklemez.
 - **Yayın:** Paylaşımlı hosting, derleme adımı yok
-- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 730'dan fazla otomatik kontrol
+- **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 820'den fazla otomatik kontrol
 
 ## Öne çıkan kararlar
 
@@ -84,6 +84,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 | Sürüm | Yayın tarihi | Neler geldi? |
 |---|---|---|
+| 7 | 20 Aralık 2026 | YouTube oynatma listesinden programa video ekleme (kod yayında, yakında açılacak), her sekmede bir kez çıkan aydınlatma bildirimi, yenilenen aydınlatma metni |
 | 6 | 20 Aralık 2026 | Haftalık durum, "Yeni notlar" bölümü, kod ve kayıt bağlantısı kopyalama, şifreyi göster/gizle, yenilenen aydınlatma metni, Türkçe 404 sayfası |
 | 5 | 19 Aralık 2026 | Görev açıklaması ve "yapamadım" notu, "geç tamamlandı" etiketi, koçluk bitince geçmişi görme, başvuruyu geri çekme, öğrenciyi koça bağlama |
 | 4 | 18 Aralık 2026 | Yapılmayanlar listesi, koçluğu bitirme, koç için puan ve sıralama, son 3 deneme ortalaması, oturum kapanınca yazılanların korunması |
