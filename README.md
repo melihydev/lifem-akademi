@@ -13,7 +13,7 @@ YKS'ye hazırlanan öğrenciler ve koçları için çalışma takip platformu. K
 
 **Koç**
 - Kendi referans koduyla gelen öğrencileri onaylar ya da reddeder.
-- Güne ya da bütün haftaya konu, soru ve deneme görevi ekler.
+- Güne ya da bütün haftaya konu, soru ve deneme görevi ekler. Görev adını yazarken kendi önceki görevlerinden öneri çıkar.
 - Kimin neyi tamamladığını ve neyin eksik kaldığını tek ekranda görür.
 - Net hedeflerini ve haftalık görüşme günlerini takip eder. Öğrencinin haftası görüşme gününden başlar, isterse pazartesiye çevirir.
 - Haftanın programını sonraki haftaya ya da başka bir öğrenciye kopyalar.
@@ -60,7 +60,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 - **Arka plan:** PHP 8, framework yok
 - **Veritabanı:** MySQL / MariaDB
-- **Arayüz:** HTML, CSS ve sade JavaScript. Telefona uyumlu, koyu modu var, dışarıdan kütüphane yüklemez.
+- **Arayüz:** HTML, CSS ve sade JavaScript. Telefon ve tablet için tasarlandı, ana ekrana eklenince uygulama gibi açılır, koyu modu var, dışarıdan kütüphane yüklemez.
 - **Video bilgileri:** YouTube Data API v3. Anahtar yalnız sunucuda durur, videolar sitede barındırılmaz.
 - **Yayın:** Paylaşımlı hosting, derleme adımı yok
 - **Test:** Üyelik, yetki, program, denemeler ve puan hesabı için 900'den fazla otomatik kontrol
@@ -87,6 +87,7 @@ Koçun eklediği görev ve öğrencinin girdiği sonuç, karşı tarafta sayfa y
 
 | Sürüm | Yayın tarihi | Neler geldi? |
 |---|---|---|
+| 10 | 21 Aralık 2026 | Telefon ve tablet: tek satır görev özetleri, önceki görevlerden öneri, yana kayan gün şeridi, ince kaydet çubuğu, ana ekrandan uygulama gibi açılma |
 | 9 | 21 Aralık 2026 | Haftanın öğrencinin görüşme gününden başlaması, şeritte görüşme günü işareti, kısalan "Yeni notlar" kutusu |
 | 8 | 20 Aralık 2026 | Listelerde YouTube Short'larını gizleme |
 | 7 | 20 Aralık 2026 | YouTube oynatma listesinden programa video ekleme, her sekmede bir kez çıkan aydınlatma bildirimi, yenilenen aydınlatma metni |
